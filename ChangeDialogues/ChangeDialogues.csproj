@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>ChangeDialogues</AssemblyName>
+    <RootNamespace>ChangeDialogues</RootNamespace>
+    <Version>2.2.0</Version>
+    <TargetFramework>net6.0</TargetFramework>
+    <PackageOutputPath>D:\Git\ChangeDialogues\Debug</PackageOutputPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Pathoschild.Stardew.ModBuildConfig" Version="4.4.0" />
+  </ItemGroup>
+</Project>
